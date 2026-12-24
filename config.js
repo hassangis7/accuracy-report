@@ -1,2 +1,2 @@
 // حط مفتاح ArcGIS بين العلامتين
-window.ESRI_KEY='';
+window.ESRI_KEY='AAPTaBq8cxLa1TS2fhZ_PJhxMnA..eV2KhIAm6TxBjzgfFqD9AXKRFfLRGTsztW_cm-3fFdzB-imBHZWSuVx48gmgxNFH91-eBjjU2VZ8mOs9XqHhexQWJabqTswBQPjJDpdYuf9DISqKH_CFlNjYn1nm1rlx7OIa2Q13-IwjQQQM72AXhaOJLJwRw07dn-YVbk9zfN9LiG5sQXkO51B-knLYAnAv2iFtxKytyHTaFNahgeaLby25Lp3DtA5Gd7cFD_ZWSuHKvwOuH_DLpczB4w..AT1_i16NIbdI';
